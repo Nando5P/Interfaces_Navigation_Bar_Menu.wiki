@@ -2,7 +2,7 @@
 
 ¡Tu opinión es fundamental para mejorar **Bar App Interface**! 
 
-Si eres un compañero de clase, un profesor o un usuario probando la aplicación, hemos habilitado la sección de **Issues** de este repositorio para centralizar todas las comunicaciones técnicas y sugerencias.
+Si eres un compañero de clase, un profesor o un usuario probando la aplicación, hemos habilitado la sección de [Issues](https://github.com/Nando5P/Interfaces_Navigation_Bar_Menu/issues/new) de este repositorio para centralizar todas las comunicaciones técnicas y sugerencias.
 
 ## 🚀 ¿Cómo reportar algo?
 
