@@ -3,18 +3,19 @@
 
 ---
 
+## 📄 1: Portada
+
 **Proyecto:** Aplicación de Gestión de Comandas (Bar App)  
 **Entorno:** Ciclo Superior DAM Dual  
 
 **Versión:** 1.0  
-**Fecha:** 19 de enero de 2026  
+**Fecha:** Enero de 2026  
 **Desarrollado por:** Fernando Parga Fernández  
 **Contacto:** 50nando05@gmail.com  
 
-
 ---
 
-## Índice
+## 📇 2: Índice
 
 1.  [Introducción](#introducción)
 2.  [Acciones Principales](#acciones-principales)
@@ -27,6 +28,8 @@
 
 ---
 
+## 🖥️ 3: Explicación de la Aplicación (I)
+
 ### Introducción
 **Bar App Interface** es una herramienta diseñada para facilitar la toma de comandas en bares y restaurantes. La aplicación utiliza un patrón MVVM para asegurar que los datos de tus pedidos estén siempre actualizados y sea fácil navegar entre las mesas.
 
@@ -38,6 +41,8 @@ La pantalla de inicio (Home) muestra todas las mesas que tienen una cuenta abier
 * **Borrado Seguro:** El icono de la **papelera** permite cerrar la cuenta. *Nota: Se ha incluido un diálogo de confirmación (validación) para evitar que borres un pedido por error.*
 
 ---
+
+## 🖥️ 4: Explicación de la Aplicación (II)
 
 ### 2. Creación de un Nuevo Pedido
 Para empezar una comanda, pulsa el botón flotante **"Nuevo Pedido"**.
@@ -54,7 +59,7 @@ Al terminar de configurar el pedido, puedes ir a "Ver Resumen Final".
 
 ---
 
-## FAQ
+## ❓ 5: Preguntas Frecuentes (FAQ)
 
 **1. ¿Por qué no se activa el botón de "Guardar"?** Asegúrate de haber introducido el nombre de la mesa y de haber seleccionado al menos un producto en la carta.
 
@@ -66,12 +71,12 @@ Al terminar de configurar el pedido, puedes ir a "Ver Resumen Final".
 
 ---
 
-## ☎️ Contacto y Soporte
+## ☎️ 6: Contacto y Soporte
 
 Si tienes problemas técnicos con la interfaz o necesitas reportar un fallo en la lógica de navegación:
 
 * **Responsable:** Fernando Parga Fernández
-* **Email Corporativo:** 50nando05@gmail.com
+* **Email:** 50nando05@gmail.com
 * **GitHub Oficial:** [Nando5P](https://github.com/Nando5P)
 
 ---
