@@ -31,4 +31,14 @@ Si buscas los informes de feedback realizados para la asignatura de **Desarrollo
 * [Feedback: Alejandro Azpeitia Blanco (actualmente vacío)](feedback_elena_rodriguez_sanz)
 
 ---
+
+## 📁 Feedback realizado a otros compañeros (Práctica)
+
+Si buscas los informes de feedback realizados para la asignatura de **Desarrollo de Interfaces**, puedes consultarlos aquí:
+
+* [Feedback: Javier Gonzalez Prados](https://github.com/Javimix5/t4_1GestionBar/issues/2)
+* [Feedback: Alejandro Azpeitia Blanco (actualmente vacío)](feedback_elena_rodriguez_sanz)
+
+---
+
 **Gracias por ayudar a mejorar este proyecto de DAM Dual.**
