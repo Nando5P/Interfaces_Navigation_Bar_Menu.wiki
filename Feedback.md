@@ -28,7 +28,7 @@ Para que pueda procesar tu comentario de la mejor forma posible, te agradezco qu
 Si buscas los informes de feedback realizados para la asignatura de **Desarrollo de Interfaces**, puedes consultarlos aquí:
 
 * [Feedback: Javier Gonzalez Prados](https://github.com/Nando5P/Interfaces_Navigation_Bar_Menu/issues/2)
-* [Feedback: Alejandro Azpeitia Blanco (actualmente vacío)](feedback_elena_rodriguez_sanz)
+* [Feedback: Alejandro Azpeitia Blanco](https://github.com/Nando5P/Interfaces_Navigation_Bar_Menu/issues/4)
 
 ---
 
