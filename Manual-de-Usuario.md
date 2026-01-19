@@ -1,82 +1,88 @@
-# MANUAL DE USUARIO - BAR APP INTERFACE
+# MANUAL DE USUARIO: BAR APP INTERFACE
 **Módulo: Desarrollo de Interfaces**
 
 ---
 
 ## 📄 1: Portada
 
-**Proyecto:** Aplicación de Gestión de Comandas (Bar App)  
+**Proyecto:** Bar App Interface
 **Entorno:** Ciclo Superior DAM Dual  
 
 **Versión:** 1.0  
 **Fecha:** Enero de 2026  
 **Desarrollado por:** Fernando Parga Fernández  
-**Contacto:** 50nando05@gmail.com  
 
 ---
 
 ## 📇 2: Índice
 
 1.  [Introducción](#introducción)
-2.  [Acciones Principales](#acciones-principales)
-    * [Gestión de Pedidos Activos](#1-gestión-de-pedidos-activos)
-    * [Creación de un Nuevo Pedido](#2-creación-de-un-nuevo-pedido)
-    * [Selección de Productos (Carta)](#3-selección-de-productos-carta)
-    * [Finalización y Feedback](#4-finalización-y-feedback)
+2.  [Explicación Detallada de la Aplicación](#explicación-detallada-de-la-aplicación)
+    * [Panel de Control y Monitorización](#1-panel-de-control-y-monitorización)
+    * [Flujo de Creación de Comandas](#2-flujo-de-creación-de-comandas)
+    * [Lógica de Selección y Catálogo](#3-lógica-de-selección-y-catálogo)
+    * [Seguridad en el Borrado y Cierre](#4-seguridad-en-el-borrado-y-cierre)
 3.  [Preguntas Frecuentes (FAQ)](#preguntas-frecuentes-faq)
 4.  [Contacto y Soporte](#contacto-y-soporte)
 
 ---
 
-## 🖥️ 3: Explicación de la Aplicación (I)
+## 🖥️ 3: Explicación Detallada de la Aplicación
 
 ### Introducción
-**Bar App Interface** es una herramienta diseñada para facilitar la toma de comandas en bares y restaurantes. La aplicación utiliza un patrón MVVM para asegurar que los datos de tus pedidos estén siempre actualizados y sea fácil navegar entre las mesas.
+**Bar App Interface** es una solución profesional desarrollada con el framework Flutter, diseñada específicamente para optimizar la toma de pedidos en entornos de hostelería de alto ritmo. La arquitectura se basa en el patrón **MVVM (Model-View-ViewModel)**, lo que garantiza que la interfaz responda instantáneamente a cualquier cambio en los datos de las comandas.
 
-### 1. Gestión de Pedidos Activos
-La pantalla de inicio (Home) muestra todas las mesas que tienen una cuenta abierta.
-* **Visualización rápida:** Cada tarjeta indica el nombre de la mesa y el número de productos.
-* **Despliegue de detalles:** Al pulsar en la tarjeta, verás la lista completa de ítems (ej: 3x Cafés, 1x Tarta de Queso).
-* **Edición:** Si el cliente desea añadir algo más, el icono del **lápiz** permite reabrir la comanda.
-* **Borrado Seguro:** El icono de la **papelera** permite cerrar la cuenta. *Nota: Se ha incluido un diálogo de confirmación (validación) para evitar que borres un pedido por error.*
+### 1. Panel de Control y Monitorización
+Al iniciar la sesión, el usuario accede a la **Pantalla Principal (Home)**. Este panel permite al personal del bar tener una visión global del estado de las mesas en tiempo real.
 
----
+* **Tarjetas Dinámicas:** Cada mesa abierta se visualiza en una tarjeta (`Card`) que resume la información crítica: nombre de la mesa e importe total.
+* **Gestión de Espacio:** Gracias al uso de `ExpansionTile`, la interfaz se mantiene limpia. El usuario puede expandir una mesa específica para revisar los productos sin perder de vista el resto de las comandas activas.
+* **Estilos Visuales:** Se ha optado por una paleta de colores basada en **Teal** y **Indigo**, que reduce la fatiga visual durante turnos largos y resalta los precios en negrita para evitar confusiones en el cobro.
 
-## 🖥️ 4: Explicación de la Aplicación (II)
 
-### 2. Creación de un Nuevo Pedido
-Para empezar una comanda, pulsa el botón flotante **"Nuevo Pedido"**.
-* **Validación de Datos:** Es obligatorio poner un nombre o mesa. Si intentas avanzar sin nombre, el sistema te mostrará un mensaje de error en el campo de texto.
 
-### 3. Selección de Productos (Carta)
-Al entrar en "Seleccionar Productos", verás una cuadrícula con la oferta del bar (Estrella Galicia, Tortilla, etc.).
-* **Tooltips:** Si dejas pulsado el dedo sobre los botones `+` o `-`, aparecerá un globo de texto informativo que te indica para qué sirve el botón.
-* **Control de Cantidad:** El sistema no permite números negativos. Si restas cuando hay 0, el producto simplemente se descarta.
+### 2. Flujo de Creación de Comandas
+El proceso para dar de alta una nueva mesa se ha diseñado para ser a prueba de errores, minimizando los pasos necesarios:
 
-### 4. Finalización y Feedback
-Al terminar de configurar el pedido, puedes ir a "Ver Resumen Final".
-* **Snackbar de éxito:** Al pulsar "Finalizar", aparecerá un mensaje en la parte inferior (Snackbar) confirmando que el pedido se ha procesado correctamente.
+* **Acceso Rápido:** Mediante el `FloatingActionButton` azul, el camarero abre el formulario de creación.
+* **Identificación Obligatoria:** La aplicación incluye un motor de **validación de formularios**. Si el usuario intenta guardar una mesa sin nombre, el campo de texto activará un aviso de error visual. Esto asegura que no existan "pedidos huérfanos" en el sistema.
+* **Interfaz de Edición:** La pantalla permite cambiar el nombre de la mesa en cualquier momento, sincronizando el cambio automáticamente con el ViewModel gracias a los `listeners`.
 
----
 
-## ❓ 5: Preguntas Frecuentes (FAQ)
+### 3. Lógica de Selección y Catálogo
+La selección de productos es la parte más interactiva de la herramienta. Al pulsar "Seleccionar Productos", el sistema despliega la carta digital:
 
-**1. ¿Por qué no se activa el botón de "Guardar"?** Asegúrate de haber introducido el nombre de la mesa y de haber seleccionado al menos un producto en la carta.
+* **Navegación en Cuadrícula:** El catálogo se organiza en un `GridView` optimizado de 6 columnas. Esto permite que el camarero localice productos icónicos como la *Estrella Galicia* o la *Tarta de Queso* de forma visual y rápida.
+* **Feedback mediante Tooltips:** Se han implementado **Tooltips** en todos los botones de control de cantidad. Al mantener pulsado el icono de añadir o quitar, el sistema muestra una etiqueta de texto descriptiva. Esta característica es vital para la formación de nuevo personal.
+* **Snackbars de Confirmación:** Cada vez que se modifica la selección, la aplicación lanza un `SnackBar` informativo. Estos mensajes son breves y no bloquean la pantalla, permitiendo seguir trabajando mientras se recibe confirmación de que el sistema ha procesado el cambio.
 
-**2. ¿Cómo sé si un pedido se ha guardado bien?** La aplicación te mostrará un aviso verde (Snackbar) en la parte inferior de la pantalla cada vez que realices una acción con éxito.
 
-**3. ¿Qué significan los iconos?** Si tienes dudas sobre un icono, mantén pulsado el botón. Hemos implementado ayuda visual (Tooltips) en toda la interfaz para guiarte.
+### 4. Seguridad en el Borrado y Cierre
+Dada la importancia de los datos económicos en un negocio, se han integrado barreras de seguridad para evitar la pérdida accidental de información:
 
-**4. ¿Puedo recuperar un pedido borrado?** No. Por seguridad de los datos, una vez que confirmas la eliminación en el diálogo emergente, la comanda se borra definitivamente.
+* **Diálogos de Confirmación:** Antes de eliminar un pedido o cerrar una mesa, la aplicación interrumpe el flujo con un `AlertDialog`. El usuario debe confirmar explícitamente la acción de **"ELIMINAR"**. 
+* **Validación de Guardado:** El botón de confirmación final solo se habilita cuando el pedido es "válido" (nombre de mesa presente y al menos un producto seleccionado). Si el pedido no cumple estos requisitos, el sistema muestra un Tooltip explicando por qué no se puede guardar.
+* **Resumen Final de Cobro:** Antes de cerrar, el usuario puede acceder a una vista de **Resumen Final**. Esta pantalla está diseñada para ser mostrada al cliente, con un desglose claro de productos, cantidades y un total resaltado en color verde esperanza, facilitando la transparencia en el servicio.
 
 ---
 
-## ☎️ 6: Contacto y Soporte
+## ❓ 4: Preguntas Frecuentes (FAQ)
 
-Si tienes problemas técnicos con la interfaz o necesitas reportar un fallo en la lógica de navegación:
+**1. ¿Qué sucede si cierro la aplicación sin guardar un pedido nuevo?** La aplicación está diseñada para ser reactiva. Sin embargo, si no confirmas la creación de la mesa, los datos temporales se descartarán para evitar saturar la lista de pedidos con pruebas fallidas.
 
-* **Responsable:** Fernando Parga Fernández
+**2. ¿Puedo editar una mesa que ya está abierta?** Sí. Simplemente pulsa en el icono del **lápiz (editar)** en la pantalla principal. Podrás añadir más productos o corregir el nombre de la mesa sin necesidad de borrar el pedido anterior.
+
+**3. ¿Por qué algunos iconos muestran un texto al dejarlos pulsados?** Es la función de **Tooltips**. Está pensada para ayudarte a identificar la función de cada botón sin necesidad de leer manuales complejos, mejorando la curva de aprendizaje.
+
+---
+
+## ☎️ 5: Contacto y Soporte
+
+Para incidencias técnicas, errores en la carga de imágenes o propuestas de nuevas funcionalidades en la interfaz:
+
+* **Desarrollador Responsable:** Fernando Parga Fernández
 * **Email:** 50nando05@gmail.com
-* **GitHub Oficial:** [Nando5P](https://github.com/Nando5P)
+* **GitHub:** [GitHub - Nando5P](https://github.com/Nando5P)
+* **Proyecto Educativo:** Desarrollo de Interfaces - 2º DAM Dual.
 
 ---
