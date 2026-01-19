@@ -27,8 +27,8 @@ Para que pueda procesar tu comentario de la mejor forma posible, te agradezco qu
 
 Si buscas los informes de feedback realizados para la asignatura de **Desarrollo de Interfaces**, puedes consultarlos aquí:
 
-* [Feedback: Juan García Martín](feedback_juan_garcia_martin)
-* [Feedback: Elena Rodríguez Sanz](feedback_elena_rodriguez_sanz)
+* [Feedback: Javier Gonzalez Prados (actualmente vacío)](feedback_juan_garcia_martin)
+* [Feedback: Alejandro Azpeitia Blanco (actualmente vacío)](feedback_elena_rodriguez_sanz)
 
 ---
 **Gracias por ayudar a mejorar este proyecto de DAM Dual.**
