@@ -38,6 +38,7 @@ Si buscas los informes de feedback realizados para la asignatura de **Desarrollo
 
 * [Feedback: Javier Gonzalez Prados](https://github.com/Javimix5/t4_1GestionBar/issues/2)
 * [Feedback: Leo Ces Fragoso](https://github.com/LeoCesF/UDAM2_DocuBar/issues/1)
+* [Feedback: Alejandro Azpeitia Blanco](https://github.com/Aldair-GL/BarApp/issues/4)
 
 ---
 
