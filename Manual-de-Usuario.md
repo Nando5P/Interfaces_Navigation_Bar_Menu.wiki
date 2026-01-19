@@ -14,7 +14,7 @@
 
 ---
 
-## 📇 Página 2: Índice
+## Índice
 
 1.  [Introducción](#introducción)
 2.  [Acciones Principales](#acciones-principales)
