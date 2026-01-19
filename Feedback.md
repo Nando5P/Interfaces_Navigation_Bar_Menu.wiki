@@ -37,7 +37,7 @@ Si buscas los informes de feedback realizados para la asignatura de **Desarrollo
 Si buscas los informes de feedback realizados para la asignatura de **Desarrollo de Interfaces**, puedes consultarlos aquí:
 
 * [Feedback: Javier Gonzalez Prados](https://github.com/Javimix5/t4_1GestionBar/issues/2)
-* [Feedback: Alejandro Azpeitia Blanco (actualmente vacío)](feedback_elena_rodriguez_sanz)
+* [Feedback: Leo Ces Fragoso](https://github.com/LeoCesF/UDAM2_DocuBar/issues/1)
 
 ---
 
