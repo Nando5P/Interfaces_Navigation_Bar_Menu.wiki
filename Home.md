@@ -22,8 +22,7 @@
 ## 📑 Índice de contenidos
 Haz clic en cualquier sección para navegar por la documentación detallada:
 
-1. [🔹 Introducción y Panel de Control](manual-explicacion-1)
-2. [🔹 Creación de Pedidos y Lógica de Selección](manual-explicacion-2)
+1. [🔹 Manual de Usuario](https://github.com/Nando5P/Interfaces_Navigation_Bar_Menu/wiki/Manual-de-Usuario)
 3. [🔹 Preguntas Frecuentes (FAQ)](manual-faq)
 4. [🔹 Contacto y Soporte Técnico](manual-contacto)
 
