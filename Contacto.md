@@ -29,4 +29,4 @@ Este proyecto ha sido desarrollado con fines educativos para el módulo de **Des
 
 ---
 
-[🏠 Volver al Índice](manual-usuario) | [⬅️ Volver a FAQ](manual-faq)
+[🏠 Volver al Índice](https://github.com/Nando5P/Interfaces_Navigation_Bar_Menu/wiki) | [⬅️ Volver a FAQ](manual-faq)
