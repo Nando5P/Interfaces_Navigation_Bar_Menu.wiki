@@ -10,3 +10,14 @@
 
 ---
 
+## 📑 Índice de contenidos
+Haz clic en cualquier sección para navegar por el manual:
+
+1. [Introducción y Panel de Control](manual-explicacion-1)
+2. [Creación de Pedidos y Lógica de Selección](manual-explicacion-2)
+3. [Preguntas Frecuentes (FAQ)](manual-faq)
+4. [Contacto y Soporte Técnico](manual-contacto)
+
+---
+*Usa los enlaces de arriba para moverte por las páginas.*
+
