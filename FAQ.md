@@ -24,4 +24,4 @@ Para esta versión de la práctica, los datos se gestionan en la memoria voláti
 
 ---
 
-[🏠 Volver al Índice](https://github.com/Nando5P/Interfaces_Navigation_Bar_Menu/wiki) | [⬅️ Volver a Explicación](manual-explicacion) | [Ir a Contacto ➡️](manual-contacto)
+[🏠 Volver al Índice](https://github.com/Nando5P/Interfaces_Navigation_Bar_Menu/wiki) | [⬅️ Volver a Explicación](https://github.com/Nando5P/Interfaces_Navigation_Bar_Menu/wiki/Manual-de-Usuario) | [Ir a Contacto ➡️](manual-contacto)
