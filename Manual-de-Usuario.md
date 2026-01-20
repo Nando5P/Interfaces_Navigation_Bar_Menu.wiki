@@ -1,88 +1,63 @@
-# MANUAL DE USUARIO: BAR APP INTERFACE
-**Módulo: Desarrollo de Interfaces**
+# 🖥️ Guía Detallada: Funcionamiento y Lógica de la App
+
+Esta sección ofrece una explicación profunda sobre el diseño, la arquitectura y el flujo operativo de la aplicación **Bar App Interface**. Se ha diseñado bajo el patrón **MVVM (Model-View-ViewModel)** para garantizar una experiencia de usuario fluida y profesional.
 
 ---
 
-## 📄 1: Portada
+## 1. Panel de Control y Monitorización de Pedidos
 
-**Proyecto:** Bar App Interface
-**Entorno:** Ciclo Superior DAM Dual  
+Al iniciar la aplicación, el usuario accede a la **Pantalla Principal (Home)**. Esta vista es el centro neurálgico del bar, permitiendo una monitorización constante del estado de las mesas.
 
-**Versión:** 1.0  
-**Fecha:** Enero de 2026  
-**Desarrollado por:** Fernando Parga Fernández  
+### Visualización mediante Tarjetas Inteligentes
+Cada mesa abierta se representa mediante una `Card` de Material Design. La interfaz ha sido optimizada para mostrar la información crítica de un solo vistazo:
+* **Identificador de Mesa:** Nombre o número asignado.
+* **Resumen Económico:** Importe total acumulado hasta el momento, resaltado en negrita y color Teal.
+* **Estado de la Comanda:** Número de ítems registrados.
 
----
-
-## 📇 2: Índice
-
-1.  [Introducción](#introducción)
-2.  [Explicación Detallada de la Aplicación](#explicación-detallada-de-la-aplicación)
-    * [Panel de Control y Monitorización](#1-panel-de-control-y-monitorización)
-    * [Flujo de Creación de Comandas](#2-flujo-de-creación-de-comandas)
-    * [Lógica de Selección y Catálogo](#3-lógica-de-selección-y-catálogo)
-    * [Seguridad en el Borrado y Cierre](#4-seguridad-en-el-borrado-y-cierre)
-3.  [Preguntas Frecuentes (FAQ)](#preguntas-frecuentes-faq)
-4.  [Contacto y Soporte](#contacto-y-soporte)
+### Sistema de Despliegue Dinámico
+Para evitar la saturación de la pantalla, se ha implementado el componente `ExpansionTile`. Esto permite que el camarero, sin cambiar de ventana, pueda desplegar el detalle de una mesa específica para revisar qué ha pedido el cliente (ej: *2x Caña*, *1x Tapa Bravas*). Al volver a pulsar, la tarjeta se contrae, manteniendo el panel organizado.
 
 ---
 
-## 🖥️ 3: Explicación Detallada de la Aplicación
+## 2. Flujo de Creación de una Nueva Comanda
 
-### Introducción
-**Bar App Interface** es una solución profesional desarrollada con el framework Flutter, diseñada específicamente para optimizar la toma de pedidos en entornos de hostelería de alto ritmo. La arquitectura se basa en el patrón **MVVM (Model-View-ViewModel)**, lo que garantiza que la interfaz responda instantáneamente a cualquier cambio en los datos de las comandas.
+El proceso de registro de pedidos se ha diseñado siguiendo estrictos criterios de **usabilidad (UX)** para minimizar errores durante el servicio.
 
-### 1. Panel de Control y Monitorización
-Al iniciar la sesión, el usuario accede a la **Pantalla Principal (Home)**. Este panel permite al personal del bar tener una visión global del estado de las mesas en tiempo real.
+### Paso 1: Identificación y Validación de Seguridad
+Al pulsar el botón flotante **"+"**, el sistema requiere un nombre o número de mesa. Se ha integrado un **motor de validación de formularios** que actúa de la siguiente manera:
+* **Validación visual:** Si se intenta avanzar sin nombre, el campo de texto se marca en rojo y lanza un aviso: *"Este campo es obligatorio"*.
+* **Bloqueo de seguridad:** El botón de "Guardar Pedido" permanece deshabilitado hasta que el formulario sea válido, evitando la creación de registros vacíos en la base de datos.
 
-* **Tarjetas Dinámicas:** Cada mesa abierta se visualiza en una tarjeta (`Card`) que resume la información crítica: nombre de la mesa e importe total.
-* **Gestión de Espacio:** Gracias al uso de `ExpansionTile`, la interfaz se mantiene limpia. El usuario puede expandir una mesa específica para revisar los productos sin perder de vista el resto de las comandas activas.
-* **Estilos Visuales:** Se ha optado por una paleta de colores basada en **Teal** y **Indigo**, que reduce la fatiga visual durante turnos largos y resalta los precios en negrita para evitar confusiones en el cobro.
-
-
-
-### 2. Flujo de Creación de Comandas
-El proceso para dar de alta una nueva mesa se ha diseñado para ser a prueba de errores, minimizando los pasos necesarios:
-
-* **Acceso Rápido:** Mediante el `FloatingActionButton` azul, el camarero abre el formulario de creación.
-* **Identificación Obligatoria:** La aplicación incluye un motor de **validación de formularios**. Si el usuario intenta guardar una mesa sin nombre, el campo de texto activará un aviso de error visual. Esto asegura que no existan "pedidos huérfanos" en el sistema.
-* **Interfaz de Edición:** La pantalla permite cambiar el nombre de la mesa en cualquier momento, sincronizando el cambio automáticamente con el ViewModel gracias a los `listeners`.
-
-
-### 3. Lógica de Selección y Catálogo
-La selección de productos es la parte más interactiva de la herramienta. Al pulsar "Seleccionar Productos", el sistema despliega la carta digital:
-
-* **Navegación en Cuadrícula:** El catálogo se organiza en un `GridView` optimizado de 6 columnas. Esto permite que el camarero localice productos icónicos como la *Estrella Galicia* o la *Tarta de Queso* de forma visual y rápida.
-* **Feedback mediante Tooltips:** Se han implementado **Tooltips** en todos los botones de control de cantidad. Al mantener pulsado el icono de añadir o quitar, el sistema muestra una etiqueta de texto descriptiva. Esta característica es vital para la formación de nuevo personal.
-* **Snackbars de Confirmación:** Cada vez que se modifica la selección, la aplicación lanza un `SnackBar` informativo. Estos mensajes son breves y no bloquean la pantalla, permitiendo seguir trabajando mientras se recibe confirmación de que el sistema ha procesado el cambio.
-
-
-### 4. Seguridad en el Borrado y Cierre
-Dada la importancia de los datos económicos en un negocio, se han integrado barreras de seguridad para evitar la pérdida accidental de información:
-
-* **Diálogos de Confirmación:** Antes de eliminar un pedido o cerrar una mesa, la aplicación interrumpe el flujo con un `AlertDialog`. El usuario debe confirmar explícitamente la acción de **"ELIMINAR"**. 
-* **Validación de Guardado:** El botón de confirmación final solo se habilita cuando el pedido es "válido" (nombre de mesa presente y al menos un producto seleccionado). Si el pedido no cumple estos requisitos, el sistema muestra un Tooltip explicando por qué no se puede guardar.
-* **Resumen Final de Cobro:** Antes de cerrar, el usuario puede acceder a una vista de **Resumen Final**. Esta pantalla está diseñada para ser mostrada al cliente, con un desglose claro de productos, cantidades y un total resaltado en color verde esperanza, facilitando la transparencia en el servicio.
+### Paso 2: Selección desde la Carta Digital
+Al pulsar en "Seleccionar Productos", se abre el catálogo visual del bar. 
+* **Interfaz GridView:** Los productos se organizan en una cuadrícula de 6 columnas. Esto permite una localización visual rápida de iconos como la *Estrella Galicia* o el *Bocadillo de Calamares*.
+* **Gestión de Errores en Imágenes:** Si una imagen de producto falla al cargar, el sistema muestra automáticamente un avatar con la inicial del producto, asegurando que la estética de la app nunca se rompa.
 
 ---
 
-## ❓ 4: Preguntas Frecuentes (FAQ)
+## 3. Lógica de Interacción y Feedback (UX)
 
-**1. ¿Qué sucede si cierro la aplicación sin guardar un pedido nuevo?** La aplicación está diseñada para ser reactiva. Sin embargo, si no confirmas la creación de la mesa, los datos temporales se descartarán para evitar saturar la lista de pedidos con pruebas fallidas.
+Para que la aplicación sea intuitiva incluso para personal sin formación previa, se han incluido elementos de ayuda visual constante:
 
-**2. ¿Puedo editar una mesa que ya está abierta?** Sí. Simplemente pulsa en el icono del **lápiz (editar)** en la pantalla principal. Podrás añadir más productos o corregir el nombre de la mesa sin necesidad de borrar el pedido anterior.
+### Ayuda Mediante Tooltips
+Siguiendo las mejores prácticas de accesibilidad, hemos añadido **Tooltips** en todos los botones críticos (añadir, quitar, borrar, imprimir). Si el usuario mantiene pulsado un botón, aparecerá un globo de texto descriptivo (ej: *"Añadir unidad"* o *"Revisar desglose final"*).
 
-**3. ¿Por qué algunos iconos muestran un texto al dejarlos pulsados?** Es la función de **Tooltips**. Está pensada para ayudarte a identificar la función de cada botón sin necesidad de leer manuales complejos, mejorando la curva de aprendizaje.
+### Notificaciones Reactivas (Snackbars)
+La aplicación se comunica constantemente con el usuario mediante **Snackbars**:
+* **Confirmación de Selección:** Al volver de la carta, aparece un aviso indicando *"Lista de productos actualizada"*.
+* **Avisos de Guardado:** Al confirmar una comanda, un Snackbar verde confirma: *"Pedido guardado con éxito"*.
+* **Gestión de Borrado:** Al eliminar un producto, el sistema informa exactamente de qué producto se ha quitado de la lista.
+
+---
+
+## 4. Finalización y Seguridad de Datos
+
+### Resumen Final de Cobro
+Antes de cerrar el proceso, la pantalla de **Resumen Final** ofrece una vista estilo "ticket". Es una pantalla limpia, con el logotipo del bar de fondo (con opacidad reducida) y un desglose claro de precios y cantidades, ideal para mostrar al cliente antes del pago.
+
+### Diálogos de Confirmación (Prevención de Desastres)
+Para evitar que un camarero borre una mesa activa por accidente, el borrado no es directo. Al pulsar el icono de la papelera, la aplicación lanza un `AlertDialog` de confirmación. El usuario debe elegir voluntariamente entre *"CANCELAR"* o *"ELIMINAR"*, asegurando que cada cierre de mesa sea una acción consciente.
 
 ---
 
-## ☎️ 5: Contacto y Soporte
-
-Para incidencias técnicas, errores en la carga de imágenes o propuestas de nuevas funcionalidades en la interfaz:
-
-* **Desarrollador Responsable:** Fernando Parga Fernández
-* **Email:** 50nando05@gmail.com
-* **GitHub:** [GitHub - Nando5P](https://github.com/Nando5P)
-* **Proyecto Educativo:** Desarrollo de Interfaces - 2º DAM Dual.
-
----
+[🏠 Volver al Índice](manual-usuario) | [Ir a FAQ ➡️](manual-faq)
