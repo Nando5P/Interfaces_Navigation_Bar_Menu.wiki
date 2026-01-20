@@ -23,7 +23,7 @@
 Haz clic en cualquier sección para navegar por la documentación detallada:
 
 1. [🔹 Manual de Usuario](https://github.com/Nando5P/Interfaces_Navigation_Bar_Menu/wiki/Manual-de-Usuario)
-3. [🔹 Preguntas Frecuentes (FAQ)](manual-faq)
+3. [🔹 Preguntas Frecuentes (FAQ)](https://github.com/Nando5P/Interfaces_Navigation_Bar_Menu/wiki/FAQ)
 4. [🔹 Contacto y Soporte Técnico](manual-contacto)
 
 **Otros recursos del proyecto:**
