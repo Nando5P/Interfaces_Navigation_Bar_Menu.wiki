@@ -27,6 +27,9 @@ Haz clic en cualquier sección para navegar por la documentación detallada:
 3. [🔹 Preguntas Frecuentes (FAQ)](manual-faq)
 4. [🔹 Contacto y Soporte Técnico](manual-contacto)
 
+**Otros recursos del proyecto:**
+* [🚀 Guía de Despliegue](https://github.com/Nando5P/Interfaces_Navigation_Bar_Menu/wiki/Gu%C3%ADa-de-Despliegue)
+* [💬 Feedback de la Aplicación](https://github.com/Nando5P/Interfaces_Navigation_Bar_Menu/wiki/Feedback)
+
 ---
 > 💡 *Sugerencia: Puedes usar el menú lateral de la Wiki para saltar entre secciones rápidamente.*
-
