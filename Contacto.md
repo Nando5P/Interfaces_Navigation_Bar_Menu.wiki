@@ -8,7 +8,7 @@ Gracias por utilizar **Bar App Interface**. Si has detectado algún error técni
 * **Nombre:** Fernando Parga Fernández
 * **Perfil de GitHub:** [Nando5P](https://github.com/Nando5P)
 * **Correo Electrónico:** [50nando05@gmail.com](mailto:50nando05@gmail.com)
-* **Institución:** Ciclo Superior en Desarrollo de Aplicaciones Multiplataforma (DAM Dual)
+* **Ciclo Superior en Desarrollo de Aplicaciones Multiplataforma (DAM Dual)**
 
 ---
 
