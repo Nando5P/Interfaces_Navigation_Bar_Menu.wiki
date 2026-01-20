@@ -60,4 +60,4 @@ Para evitar que un camarero borre una mesa activa por accidente, el borrado no e
 
 ---
 
-[🏠 Volver al Índice](https://github.com/Nando5P/Interfaces_Navigation_Bar_Menu/wiki) | [Ir a FAQ ➡️](manual-faq)
+[🏠 Volver al Índice](https://github.com/Nando5P/Interfaces_Navigation_Bar_Menu/wiki) | [Ir a FAQ ➡️](https://github.com/Nando5P/Interfaces_Navigation_Bar_Menu/wiki/FAQ)
