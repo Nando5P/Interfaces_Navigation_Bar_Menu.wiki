@@ -3,21 +3,30 @@
 
 ---
 
-* **Versión:** 1.0  
-* **Desarrollado por:** [Fernando Parga Fernández](https://github.com/Nando5P)  
-* **Contacto:** 50nando05@gmail.com  
+## 📄 Portada
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
+  <img src="https://img.shields.io/badge/Version-1.0.0-green?style=for-the-badge" alt="Version">
+</p>
+
+**Información del Proyecto:**
+* **Desarrollado por:** [Fernando Parga Fernández](https://github.com/Nando5P)
+* **Contacto:** 50nando05@gmail.com
 * **Fecha:** Enero de 2026
+* **Ciclo Superior DAM Dual**
 
 ---
 
 ## 📑 Índice de contenidos
-Haz clic en cualquier sección para navegar por el manual:
+Haz clic en cualquier sección para navegar por la documentación detallada:
 
-1. [Introducción y Panel de Control](manual-explicacion-1)
-2. [Creación de Pedidos y Lógica de Selección](manual-explicacion-2)
-3. [Preguntas Frecuentes (FAQ)](manual-faq)
-4. [Contacto y Soporte Técnico](manual-contacto)
+1. [🔹 Introducción y Panel de Control](manual-explicacion-1)
+2. [🔹 Creación de Pedidos y Lógica de Selección](manual-explicacion-2)
+3. [🔹 Preguntas Frecuentes (FAQ)](manual-faq)
+4. [🔹 Contacto y Soporte Técnico](manual-contacto)
 
 ---
-*Usa los enlaces de arriba para moverte por las páginas.*
+> 💡 *Sugerencia: Puedes usar el menú lateral de la Wiki para saltar entre secciones rápidamente.*
 
